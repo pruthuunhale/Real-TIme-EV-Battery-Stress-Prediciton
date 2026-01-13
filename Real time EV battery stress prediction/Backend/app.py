@@ -32,5 +32,6 @@ def predict():
     return jsonify({"stress": stress})
 
 if __name__ == "__main__":
-    print("🚀 Starting EV Battery Stress API...")
+    print("Starting EV Battery Stress API...")
     app.run(host="127.0.0.1", port=5000, debug=True)
+
